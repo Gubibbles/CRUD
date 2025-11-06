@@ -43,7 +43,7 @@
     </main>
 
     <?php
-
+    
         try {
             if($_SERVER["REQUEST_METHOD"] == "post"){
                 include("../conexao/conexao.php");
@@ -79,7 +79,7 @@
                 echo "<div class='mensagem erro'>Erro ao cadastrar. Tente novamente mais tarde.</div>";
             }
         }
-
+        
     ?>
 </body>
 </html>
