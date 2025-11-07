@@ -3,7 +3,7 @@
     $servername = "localhost"; //ip ou dominio do servidor
     $username = "root"; //usuário no banco de dados
     $password = ""; //senha do usuário no banco de dados
-    $dbname = "faculdade";
+    $dbname = "faculdade1";
 
     //Criar conexão com o banco de dados
     $conn = new mysqli($servername, $username, $password, $dbname);
